@@ -1,5 +1,3 @@
-# Skill Set
-
 ## Frontend
 
 - Next.js
