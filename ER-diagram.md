@@ -25,7 +25,7 @@ docker container run \
         -s public
 ```
 
-# public sceham, postgres db
+# auth sceham, postgres db
 
 
 ![relationships real compact](https://github.com/tabi-memo/backend/assets/59109232/4b530fcf-77b7-41a7-9c82-8652d9d34f0a)
