@@ -1,6 +1,9 @@
 # public sceham, postgres db
 
-<img width="813" alt="Screenshot 2023-12-21 at 4 26 49 PM" src="https://github.com/tabi-memo/backend/assets/59109232/31225353-dc7a-4802-9b73-ea3595044a67">
+![relationships real large](https://github.com/tabi-memo/backend/assets/59109232/4979554c-3b6b-4f9b-9b5d-7bf531f5b7e5)
+
+
+
 
 ```sh
 #!/usr/bin/env bash
